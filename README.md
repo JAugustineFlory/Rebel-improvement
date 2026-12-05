@@ -1,9 +1,9 @@
-# Kinetic Movement Studio
+# REBEL Dance & Pole
 
-A responsive, original frontend concept for a boutique dance and movement studio.
+A responsive frontend concept for REBEL Dance & Pole.
 
 ## Run locally
 
-Open `index.html` in a browser. The sample schedule, mobile navigation, and booking
-dialog work entirely in the browser; booking is a demo and does not submit personal
-information to a server.
+Open `index.html` in a browser. Mobile navigation works locally; class cards and
+booking calls to action link to REBEL's live class, schedule, and social pages.
+Studio imagery and the logo are in `resources/`.
